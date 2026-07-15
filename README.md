@@ -122,14 +122,17 @@ TransitOps is engineered to execute high-speed data calculations and intelligent
 
 | Dashboard & KPI Overview | Fleet & Electric Vehicle Management |
 | :---: | :---: |
+| ![Dashboard & KPI Overview](docs/screenshots/dashboard.png) | ![Fleet & Electric Vehicle Management](docs/screenshots/fleet.png) |
 | *Real-time metrics for active trips, utilization, maintenance status, and monthly fuel cost overview.* | *Comprehensive registry tracking Sedans, Vans, and Electric Semi-trucks (BMW i4, eSprinter, Tesla Semi, XCIENT).* |
 
 | Trip Dispatch & Multi-attribute Filtering | Maintenance & Service Scheduling |
 | :---: | :---: |
+| ![Trip Dispatch & Multi-attribute Filtering](docs/screenshots/trips.png) | ![Maintenance & Service Scheduling](docs/screenshots/maintenance.png) |
 | *Full route management with dynamic origin/destination search, schedule status, and cargo tracking.* | *Automated tracking for upcoming, pending, in-progress, and overdue vehicle diagnostic services.* |
 
 | Financial Analytics & Fuel Consumption | Driver License & Status Management |
 | :---: | :---: |
+| ![Financial Analytics & Fuel Consumption](docs/screenshots/analytics.png) | ![Driver License & Status Management](docs/screenshots/drivers.png) |
 | *Interactive weekly trip volume, distance curves, and monthly fuel spend vs. consumption bar charts.* | *Driver assignment tracking, contact info, status monitoring (On Trip, Available, On Leave), and license expiration dates.* |
 
 ---
