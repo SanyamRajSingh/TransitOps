@@ -114,8 +114,7 @@ TransitOps is engineered to execute high-speed data calculations and intelligent
 
 ## 🎥 Demo Video Link
 
-<!-- Replace the link below with the actual YouTube/Loom video link before final submission -->
-> **[Watch TransitOps E2E Demo Video (Placeholder Link)](https://youtube.com/placeholder)**
+> **[Watch TransitOps E2E Demo Video on Google Drive](https://drive.google.com/file/d/19bhfdLq8zEjT7EpYQ959T5hg1q2664oa/view?usp=sharing)**
 
 ---
 
