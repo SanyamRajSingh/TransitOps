@@ -118,22 +118,28 @@ TransitOps is engineered to execute high-speed data calculations and intelligent
 
 ---
 
-## 📸 Screenshots
+## 📸 Screenshots & Core Modules
 
-| Dashboard & KPI Overview | Fleet & Vehicle Management |
+| Dashboard & KPI Overview | Fleet & Electric Vehicle Management |
 | :---: | :---: |
-| ![Dashboard Overview](https://via.placeholder.com/600x350/0f172a/38bdf8?text=TransitOps+Dashboard+Overview) | ![Fleet Management](https://via.placeholder.com/600x350/0f172a/38bdf8?text=Fleet+%26+Vehicle+Management) |
+| *Real-time metrics for active trips, utilization, maintenance status, and monthly fuel cost overview.* | *Comprehensive registry tracking Sedans, Vans, and Electric Semi-trucks (BMW i4, eSprinter, Tesla Semi, XCIENT).* |
 
-| Trip Dispatch & Timeline | Financial Analytics & Expenses |
+| Trip Dispatch & Multi-attribute Filtering | Maintenance & Service Scheduling |
 | :---: | :---: |
-| ![Trip Dispatch](https://via.placeholder.com/600x350/0f172a/38bdf8?text=Trip+Dispatch+%26+Timeline) | ![Financial Analytics](https://via.placeholder.com/600x350/0f172a/38bdf8?text=Analytics+%26+Expense+Tracking) |
+| *Full route management with dynamic origin/destination search, schedule status, and cargo tracking.* | *Automated tracking for upcoming, pending, in-progress, and overdue vehicle diagnostic services.* |
+
+| Financial Analytics & Fuel Consumption | Driver License & Status Management |
+| :---: | :---: |
+| *Interactive weekly trip volume, distance curves, and monthly fuel spend vs. consumption bar charts.* | *Driver assignment tracking, contact info, status monitoring (On Trip, Available, On Leave), and license expiration dates.* |
 
 ---
 
 ## 👥 Contributors
 
 - **Sanyam Raj Singh** – *Project Lead & Full Stack Engineer* ([@SanyamRajSingh](https://github.com/SanyamRajSingh))
-- **TransitOps Development Team** – *OSDHack 2026 Submission*
+- **Isha Chakravorty** – *Core Developer & Frontend/UI Specialist* ([@Isha-Chakravorty](https://github.com/Isha-Chakravorty))
+- **Praneet** – *Core Developer & Operations Workflow Engineer* ([@Praneet6](https://github.com/Praneet6))
+- **Hersita** – *Core Developer & Data/Analytics Integration Engineer* ([@hersita-01](https://github.com/hersita-01))
 
 ---
 
