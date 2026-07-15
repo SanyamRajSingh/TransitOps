@@ -142,4 +142,4 @@ TransitOps is engineered to execute high-speed data calculations and intelligent
 
 TransitOps demonstrates how modern web technologies can transform traditional logistics management into a sleek, real-time, and highly reliable operational experience. By combining an accessible, responsive UI with robust on-device data processing and a clean enterprise architecture, TransitOps provides fleet operators with the exact tools needed to reduce costs, eliminate downtime, and optimize transport operations at scale.
 
-**Submitted with pride for OSDHack 2026.**
+
